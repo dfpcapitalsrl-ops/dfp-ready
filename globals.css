@@ -1,0 +1,11 @@
+export default function Home() {
+  return (
+    <div style={{fontFamily:'Arial',padding:'40px'}}>
+      <h1>DFP TRAVELS</h1>
+      <p>Chauffeur Service & Dolomites Tours</p>
+      <p>Luxury chauffeur service in the Dolomites.</p>
+
+      <a href="https://wa.me/390000000000">WhatsApp</a>
+    </div>
+  );
+}
